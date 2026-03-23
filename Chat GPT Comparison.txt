@@ -1,0 +1,40 @@
+Dear Chat GPT,
+
+I'm a 6th grader in Taiwan. Please add up these 13 nutrition numbers in one row
+
+Vitamin A (IU): 
+Vitamin B12 (ug):
+ Vitamin C (mg):
+ Vitamin E (mg): 
+Calcium (mg): 
+Iron (mg): 
+Potassium (mg):
+Fiber (g): 
+Protein (g): 
+Fat (g): 
+Carbs(g):
+Sugar (g):
+Sodium (mg):
+
+for this day:
+
+Dinner last night was a big pot of soup with lots of stuff, like pork, cabbage, spinach, carrot, corn, tofu, and Taiwanese tempura. My breakfast was a steak and eggs with cheese, and lunch was a cheese hot dog on a bun and a kiwi. I had a little mango juice after school.
+
+
+Here are the answers I counted. Why are they different from yours?
+
+Vitamin A: 15153 IU
+Vitamin B12: 2.94 ug
+Vitamin C: 186.7 mg
+Vitamin E: 13.32 mg
+Calcium: 783 mg
+Iron:	16.8 mg
+Potassium: 2829 mg
+Fiber: 15.9 g
+
+Protein: 90.8 g
+Fat: 112.1 g		
+Carbs: 151.7 g
+
+Sugar: 49.1 g
+Sodium: 3152 mg

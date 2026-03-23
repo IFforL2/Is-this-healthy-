@@ -1,0 +1,63 @@
+1. 將此地址粘貼到您的瀏覽器中。
+https://www.w3schools.com/html/tryit.asp?filename=tryhtml_basic
+
+2. 上面的網站是一個JS閱讀器工具。 將下面的所有內容粘貼到左側窗口中。
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>How does the Food Robot work?</h1>
+
+<p id="Nutrition Robot"></p>
+
+<script>
+//3. 更改食物名稱。 “var”告訴 JS 你有 1 顆蘋果，或者一份蘋果。
+var apple = 1 
+
+//這告訴 JS 這些營養素是數字。 不要改變它們。
+var vitaminA = 0 
+var vitaminB = 0
+var vitaminC = 0
+var vitaminE = 0
+var calcium = 0
+var iron = 0
+var potassium = 0
+var protein = 0
+var fiber = 0
+var carbs = 0
+var sugar = 0
+
+//4. a) 這就是 JS 做數學的方式。 更改食物名稱 13 次。b) 更改每個紅色數字。 一份幫助中含有多少營養素？
+
+    var vitaminA = vitaminA + apple * 1333;
+    var vitaminB = vitaminB + apple * 0;
+    var vitaminC = vitaminC + apple * 4.5;
+    var vitaminE = vitaminE + apple * 0.10;
+    var calcium = calcium + apple * 6;
+    var iron = iron + apple * 0.1;
+    var potassium = potassium + apple * 164;
+    var protein = protein + apple * 0.4;
+    var fiber = fiber + apple * 2.2;
+    var fat = fat + apple * 0.3;
+    var sodium = sodium + apple * 6;
+    var carbs = carbs + apple * 18.9;
+    var sugar = sugar + apple * 16.8;
+
+//這就是 JS 顯示結果的方式。 不要改變它。
+document.getElementById("Nutrition Robot").innerHTML =
+
+//6. 更改此 JS 語句以顯示不同的食物及其營養成分。
+"An apple has " + vitaminC + "mg of vitamin C."
+
+//7. 現在按上面綠色的 “Run>” 按鈕。 看右邊的窗口。
+
+//8. 獎勵：回到綠色主題 3。 在“var apple = 1”下, 寫，“var banana = 1”。 或者寫另一個食物名稱。
+
+//9. 獎勵：回到綠色主題 5。 複製所有 13 個“var”句子並將它們粘貼在下面。 將食物名稱更改為“banana”或其他食物名稱。
+
+//現在右邊的屏幕應該顯示兩種食物的總和！
+</script>
+
+</body>
+</html>

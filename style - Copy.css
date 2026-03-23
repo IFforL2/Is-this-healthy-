@@ -1,0 +1,93 @@
+/********************You can put Google fonts and other web fonts here. (Remove slash and asterisk.)*****************/
+@import url('https://raw.githubusercontent.com/IFforL2/Chinese-Bookmarklets-for-Reading/4edabdab9e3609cf669191b9cbd8feb47b931cf0/style2.css');
+/***@import url('https://fonts.googleapis.com/css2?family=Sriracha&display=swap');***/
+/***@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light+Two&display=swap');***/
+/***@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap');***/
+/***@import url('http://fonts.cdnfonts.com/css/sweetie-pie');***/
+/***@import url(//db.onlinewebfonts.com/c/6fcadbafe6e2c14076f22e3f71cadb5f?family=My+Kids+Handwritten-Basic)***/
+
+a.squiffy-link /****This controls the appearance of section and passage links.****/
+{
+    text-decoration: none; /***This controls the underline of the links.****/
+    color: red;
+    cursor: pointer;
+}
+a.squiffy-link.disabled
+{
+    text-decoration: inherit;
+    color: inherit !important;
+    cursor: inherit;
+}
+a.squiffy-header-link /****This controls the appearance of the "Restart" link.****/
+{
+    text-decoration: solid;
+    background-color: white;
+    color: red;
+    cursor: pointer;
+}
+div#squiffy-container
+{
+    color: white;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: sans-serif
+}
+div#squiffy-header	/****This controls the size and position of the "Restart" link.****/
+{
+    font-size: 14px;
+    text-align: right;
+}
+div#squiffy /****This controls the text color, size, and font of section and passage texts.****/
+{
+    color: black;
+    font-size: 14px;
+    font-family: 'PrintClearly', 'Piyin01', 'Noto Color Emoji', sans-serif;
+
+}
+hr {			/****This controls spacing and color of the border between sections and passages after clicking a link.****/
+    border: 0;
+    height: 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    margin-top: 16px; margin-bottom: 16px;
+}
+
+body {
+    background-image: url('robot background.jpg');    
+    background-color: white; 	/****This controls the color of the larger background of the game.******/
+}
+
+input {			/****This controls the appearance of <input/> boxes.****/
+  width: 40%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  background-color:white; 
+  border:solid; 
+  border-bottom: solid;
+  color:black;
+  font-size: 14px;
+  font-family: sans-serif
+  }
+  input:focus {
+  background-color:transparent; 
+  outline:none; 
+  }
+
+textarea {			/****This controls the appearance of <textarea> boxes.****/
+  width: 40%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  background-color:white; 
+  border:none; 
+  border-bottom: none;
+  color: black;
+  font-size: 14px;
+  font-family: sans-serif
+  }
+  input:focus {
+  background-color:white; 
+  outline:none; 
+  }
