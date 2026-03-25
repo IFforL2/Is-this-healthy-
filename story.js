@@ -1654,6 +1654,24 @@ squiffy.story.sections = {
 			var sodium = sodium + carrot * 34;
 			var carbs = carbs + carrot * 4.3;
 			var sugar = sugar + carrot * 2.6;
+
+			var onion = squiffy.get("onion");
+    			var vocab = vocab + ", " + "onion";
+    			var onions = squiffy.get("onions");
+         		if (onions > 0){var onion = onion + onions * 2};
+    		var vitaminA = vitaminA + onion * 0;
+    		var vitaminB = vitaminB + onion * 0;
+    		var vitaminC = vitaminC + onion * 5.6;
+    		var vitaminE = vitaminE + onion * 0.03;
+    		var calcium = calcium + onion * 25;
+    		var iron = iron + onion * 0.4;
+    		var potassium = potassium + onion * 145;
+    		var protein = protein + onion * 1.0;
+    		var fiber = fiber + onion * 1.3;
+   			var fat = fat + onion * 0.1;
+    		var sodium = sodium + onion * 3;
+    		var carbs = carbs + onion * 10.0;
+		    var sugar = sugar + onion * 5.3;
 			
 			var daikon = squiffy.get("daikon");
 			var vocab = vocab + ", " + "daikon";
